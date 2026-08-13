@@ -1,66 +1,65 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Fitness Challenge Platform</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack - Personal Fitness Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>🏋️ Fitness Challenge Platform</h1>
-    <p>Join challenges, track progress, and win achievements!</p>
-</header>
 
-<section class="challenges">
-    <h2>🔥 Challenges</h2>
-    <ul>
-        <li>30-Day Push-Up Challenge</li>
-        <li>10,000 Steps Challenge</li>
-        <li>Plank Hold Challenge</li>
-    </ul>
-</section>
+    <header>
+        <nav class="navbar">
+            <div class="logo">🏋🏾‍♀️ FitTrack</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="dashboard.php">Dashboard</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<section class="features">
-    <h2>⭐ Features</h2>
-    <ul>
-        <li>Challenge Creation</li>
-        <li>Leaderboards</li>
-        <li>Daily Activity Logging</li>
-        <li>Achievement Badges</li>
-        <li>Team Competitions</li>
-        <li>Progress Rankings</li>
-    </ul>
-</section>
+    <main class="container">
+      
+        <section class="card hero-card">
+            <div class="hero-content">
+                <h1>Transform Your Health with <span>FitTrack</span></h1>
+                <p>
+                    Your all-in-one personal fitness dashboard to record workouts, track daily step progress, monitor nutrition, and reach your goals faster.
+                </p>
+                <a href="dashboard.php"><button class="btn">Get Started</button></a>
+            </div>
+            <div class="hero-image-container">
+                
+                <img src="images/hero-fitness.jpg" 
+                     onerror="this.src='https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=800&auto=format&fit=crop'" 
+                     alt="Fitness Training" 
+                     class="hero-img">
+            </div>
+        </section>
 
-<section class="leaderboard">
-    <h2>🏆 Leaderboard</h2>
-    <table>
-        <tr>
-            <th>Rank</th>
-            <th>Name</th>
-            <th>Points</th>
-        </tr>
-        <tr>
-            <td>1</td>
-            <td>Alex</td>
-            <td>1500</td>
-        </tr>
-        <tr>
-            <td>2</td>
-            <td>Sam</td>
-            <td>1200</td>
-        </tr>
-    </table>
-</section>
+        
+        <section class="grid-2" style="margin-top: 1.5rem;">
+            <div class="card">
+                <h3>🎯 Website Purpose & Overview</h3>
+                <p style="margin-top: 0.5rem; line-height: 1.6;">
+                    FitTrack is designed to give users a streamlined, centralized space to monitor daily activity. By providing real-time visual metrics, the platform encourages healthy daily routines and consistent workout habits.
+                </p>
+            </div>
+            <div class="card">
+                <h3>📊 Key Platform Features</h3>
+                <ul style="margin-top: 0.5rem; padding-left: 1.2rem; line-height: 1.8;">
+                    <li>🔥 Daily Calorie & Step Counter</li>
+                    <li>💧 Interactive Water Tracker</li>
+                    <li>🏋🏾 Workout Logging via MySQL Database</li>
+                    <li>🏆 Achievement Badges & 5-Day Streaks</li>
+                </ul>
+            </div>
+        </section>
+    </main>
 
-<section class="badges">
-    <h2>🏅 Achievements</h2>
-    <p>Earn badges by completing challenges!</p>
-</section>
-
-<footer>
-    <p>Fitness Challenge Platform © 2026</p>
-</footer>
-
+    <script src="script.js"></script>
 </body>
 </html>
